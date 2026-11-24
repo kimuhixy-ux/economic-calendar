@@ -1721,6 +1721,15 @@
    "source": "bea"
   },
   {
+   "region": "ユーロ圏",
+   "label": "HICP速報（消費者物価）",
+   "start": "2027-12-01T10:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://ec.europa.eu/eurostat/news/release-calendar",
+   "note": "Flash estimate inflation euro area / November 2027",
+   "source": "eurostat"
+  },
+  {
    "region": "米国",
    "label": "GDP",
    "start": "2027-12-01T13:30:00Z",

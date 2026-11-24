@@ -1904,6 +1904,16 @@ DESCRIPTION:Personal Income and Outlays\, October 2027\nhttps://www.bea.go
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8cd0cc3643eef1760152ee9ae7db7c7095fc833d@economic-calendar
+DTSTAMP:20271201T100000Z
+DTSTART:20271201T100000Z
+DURATION:PT30M
+SUMMARY:【ユーロ圏】HICP速報（消費者物価）
+DESCRIPTION:Flash estimate inflation euro area / November 2027\nhttps://ec
+ .europa.eu/eurostat/news/release-calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6233465102e997177cb0ddb9187acbd5445adf69@economic-calendar
 DTSTAMP:20271201T133000Z
 DTSTART:20271201T133000Z
