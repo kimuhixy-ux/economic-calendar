@@ -1866,11 +1866,29 @@
   },
   {
    "region": "英国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2028-02-16T07:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
+   "note": "Consumer price inflation, UK: January 2028",
+   "source": "ons"
+  },
+  {
+   "region": "英国",
    "label": "月次GDP",
    "start": "2028-02-17T07:00:00Z",
    "allDay": false,
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "GDP monthly estimate, UK: December 2027",
+   "source": "ons"
+  },
+  {
+   "region": "英国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2028-03-22T07:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
+   "note": "Consumer price inflation, UK: February 2028",
    "source": "ons"
   },
   {
