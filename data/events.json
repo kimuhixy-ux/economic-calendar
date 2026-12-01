@@ -1064,6 +1064,15 @@
    "source": "census"
   },
   {
+   "region": "豪州",
+   "label": "賃金指数",
+   "start": "2027-05-19T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.abs.gov.au/release-calendar/future-releases/202705",
+   "note": "",
+   "source": "abs"
+  },
+  {
    "region": "英国",
    "label": "消費者物価指数（CPI）",
    "start": "2027-05-19T06:00:00Z",
@@ -1071,6 +1080,24 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "Consumer price inflation, UK: April 2027",
    "source": "ons"
+  },
+  {
+   "region": "豪州",
+   "label": "雇用統計",
+   "start": "2027-05-20T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.abs.gov.au/release-calendar/future-releases/202705",
+   "note": "",
+   "source": "abs"
+  },
+  {
+   "region": "豪州",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-05-26T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.abs.gov.au/release-calendar/future-releases/202705",
+   "note": "",
+   "source": "abs"
   },
   {
    "region": "米国",
