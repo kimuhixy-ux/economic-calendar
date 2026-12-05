@@ -361,6 +361,16 @@ DESCRIPTION:GDP monthly estimate\, UK: October 2026\nhttps://www.ons.gov.u
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aa19abcfb360c633400628f8619820e9a941269c@economic-calendar
+DTSTAMP:20261214T133000Z
+DTSTART:20261214T133000Z
+DURATION:PT30M
+SUMMARY:【カナダ】消費者物価指数（CPI）
+DESCRIPTION:Consumer Price Index\, November 2026\nhttps://www150.statcan.g
+ c.ca/n1/dai-quo/cal2-eng.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cec4418a1a3d08e45852fe19fa7fb47c641afe3a@economic-calendar
 DTSTAMP:20261215T020000Z
 DTSTART:20261215T020000Z
@@ -1946,9 +1956,8 @@ DTSTAMP:20271201T133000Z
 DTSTART:20271201T133000Z
 DURATION:PT30M
 SUMMARY:【米国】GDP
-DESCRIPTION:Gross Domestic Product by County and Personal Income by County
- \, 2026\nhttps://www.bea.gov/news/schedule/ics/online-calendar-subscripti
- on.ics
+DESCRIPTION:GDP by County and Personal Income by County\, 2026\nhttps://ww
+ w.bea.gov/news/schedule/ics/online-calendar-subscription.ics
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
