@@ -1964,6 +1964,15 @@
    "source": "ecb"
   },
   {
+   "region": "英国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2028-05-17T06:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
+   "note": "Consumer price inflation, UK: April 2028",
+   "source": "ons"
+  },
+  {
    "region": "ユーロ圏",
    "label": "ECB 政策金利発表",
    "start": "2028-06-08T12:15:00Z",
@@ -2101,7 +2110,7 @@
   {
    "region": "英国",
    "label": "消費者物価指数（CPI）",
-   "start": "2029-01-17T07:30:00Z",
+   "start": "2029-01-17T07:00:00Z",
    "allDay": false,
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "Consumer price inflation, UK: December 2028",
