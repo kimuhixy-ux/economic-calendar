@@ -870,8 +870,9 @@ DTSTAMP:20270317T180000Z
 DTSTART:20270317T180000Z
 DURATION:PT30M
 SUMMARY:【米国】FOMC 政策金利発表
-DESCRIPTION:14:00は例年の時刻（公式日程に時刻の記載なし
- ）\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+DESCRIPTION:経済見通し（SEP）あり。14:00は例年の時刻（公
+ 式日程に時刻の記載なし）\nhttps://www.federalreserve.gov/mone
+ tarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1274,8 +1275,9 @@ DTSTAMP:20270609T180000Z
 DTSTART:20270609T180000Z
 DURATION:PT30M
 SUMMARY:【米国】FOMC 政策金利発表
-DESCRIPTION:14:00は例年の時刻（公式日程に時刻の記載なし
- ）\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+DESCRIPTION:経済見通し（SEP）あり。14:00は例年の時刻（公
+ 式日程に時刻の記載なし）\nhttps://www.federalreserve.gov/mone
+ tarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1645,8 +1647,9 @@ DTSTAMP:20270915T180000Z
 DTSTART:20270915T180000Z
 DURATION:PT30M
 SUMMARY:【米国】FOMC 政策金利発表
-DESCRIPTION:14:00は例年の時刻（公式日程に時刻の記載なし
- ）\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+DESCRIPTION:経済見通し（SEP）あり。14:00は例年の時刻（公
+ 式日程に時刻の記載なし）\nhttps://www.federalreserve.gov/mone
+ tarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1916,8 +1919,9 @@ DTSTAMP:20271117T190000Z
 DTSTART:20271117T190000Z
 DURATION:PT30M
 SUMMARY:【米国】FOMC 政策金利発表
-DESCRIPTION:14:00は例年の時刻（公式日程に時刻の記載なし
- ）\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+DESCRIPTION:経済見通し（SEP）あり。14:00は例年の時刻（公
+ 式日程に時刻の記載なし）\nhttps://www.federalreserve.gov/mone
+ tarypolicy/fomccalendars.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

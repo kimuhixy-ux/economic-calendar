@@ -790,7 +790,7 @@
    "start": "2027-03-17T18:00:00Z",
    "allDay": false,
    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "note": "14:00は例年の時刻（公式日程に時刻の記載なし）",
+   "note": "経済見通し（SEP）あり。14:00は例年の時刻（公式日程に時刻の記載なし）",
    "source": "fomc"
   },
   {
@@ -1159,7 +1159,7 @@
    "start": "2027-06-09T18:00:00Z",
    "allDay": false,
    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "note": "14:00は例年の時刻（公式日程に時刻の記載なし）",
+   "note": "経済見通し（SEP）あり。14:00は例年の時刻（公式日程に時刻の記載なし）",
    "source": "fomc"
   },
   {
@@ -1492,7 +1492,7 @@
    "start": "2027-09-15T18:00:00Z",
    "allDay": false,
    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "note": "14:00は例年の時刻（公式日程に時刻の記載なし）",
+   "note": "経済見通し（SEP）あり。14:00は例年の時刻（公式日程に時刻の記載なし）",
    "source": "fomc"
   },
   {
@@ -1735,7 +1735,7 @@
    "start": "2027-11-17T19:00:00Z",
    "allDay": false,
    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "note": "14:00は例年の時刻（公式日程に時刻の記載なし）",
+   "note": "経済見通し（SEP）あり。14:00は例年の時刻（公式日程に時刻の記載なし）",
    "source": "fomc"
   },
   {
