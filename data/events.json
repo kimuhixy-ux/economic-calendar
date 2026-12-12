@@ -434,6 +434,15 @@
    "source": "bea"
   },
   {
+   "region": "カナダ",
+   "label": "GDP",
+   "start": "2026-12-23T13:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
+   "note": "Gross domestic product by industry, October 2026",
+   "source": "statcan"
+  },
+  {
    "region": "米国",
    "label": "個人所得・支出（PCE）",
    "start": "2026-12-23T13:30:00Z",
