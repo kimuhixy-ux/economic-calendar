@@ -920,15 +920,6 @@
    "source": "ons"
   },
   {
-   "region": "豪州",
-   "label": "雇用統計",
-   "start": "2027-04-15T01:30:00Z",
-   "allDay": false,
-   "sourceUrl": "https://www.abs.gov.au/release-calendar/future-releases/202704",
-   "note": "",
-   "source": "abs"
-  },
-  {
    "region": "米国",
    "label": "小売売上高",
    "start": "2027-04-16T12:30:00Z",
@@ -945,6 +936,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "Consumer price inflation, UK: March 2027",
    "source": "ons"
+  },
+  {
+   "region": "豪州",
+   "label": "雇用統計",
+   "start": "2027-04-22T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.abs.gov.au/release-calendar/future-releases/202704",
+   "note": "",
+   "source": "abs"
   },
   {
    "region": "日本",
