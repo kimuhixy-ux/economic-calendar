@@ -785,6 +785,15 @@
    "source": "ons"
   },
   {
+   "region": "英国",
+   "label": "雇用統計",
+   "start": "2027-03-16T07:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
+   "note": "UK Labour Market: March 2027",
+   "source": "ons"
+  },
+  {
    "region": "米国",
    "label": "小売売上高",
    "start": "2027-03-16T12:30:00Z",
