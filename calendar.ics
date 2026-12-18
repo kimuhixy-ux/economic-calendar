@@ -1805,16 +1805,6 @@ DESCRIPTION:14:00は例年の時刻（公式日程に時刻の記載なし
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd2db576a7e74f8d6b89c552d5cad26089a6cced@economic-calendar
-DTSTAMP:20271028T121500Z
-DTSTART:20271028T121500Z
-DURATION:PT30M
-SUMMARY:【ユーロ圏】ECB 政策金利発表
-DESCRIPTION:14:15は例年の時刻（公式日程に時刻の記載なし
- ）\nhttps://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:afadf10647f7d77fb853d180d966233d6cfe261d@economic-calendar
 DTSTAMP:20271028T123000Z
 DTSTART:20271028T123000Z
@@ -2116,6 +2106,16 @@ DESCRIPTION:Consumer price inflation\, UK: December 2027\nhttps://www.ons.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2c53a579c40ea583043c5644408fad4d7314f3ba@economic-calendar
+DTSTAMP:20280203T120000Z
+DTSTART:20280203T120000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fdfba20b7439fef35c8f6a3dfe1ac870190ec9c5@economic-calendar
 DTSTAMP:20280203T131500Z
 DTSTART:20280203T131500Z
@@ -2143,6 +2143,16 @@ DURATION:PT30M
 SUMMARY:【英国】月次GDP
 DESCRIPTION:GDP monthly estimate\, UK: December 2027\nhttps://www.ons.gov.
  uk/releasecalendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0066140511ae3bdc65ef4bef7961a4539b980788@economic-calendar
+DTSTAMP:20280309T120000Z
+DTSTART:20280309T120000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2186,6 +2196,16 @@ DESCRIPTION:Consumer price inflation\, UK: March 2028\nhttps://www.ons.gov
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:75232ec610155fbfa8b240affa721153d409da17@economic-calendar
+DTSTAMP:20280427T110000Z
+DTSTART:20280427T110000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:383a72b70da651888dcbd3531c19d174ea3e94ec@economic-calendar
 DTSTAMP:20280504T121500Z
 DTSTART:20280504T121500Z
@@ -2226,6 +2246,16 @@ DESCRIPTION:https://www.snb.ch/en/services-events/digital-services/event-s
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:991e97943336088d74ae868b2a13ed25fd866f1a@economic-calendar
+DTSTAMP:20280615T110000Z
+DTSTART:20280615T110000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1c86f0699cb110395cada441c29d8a5e93698e69@economic-calendar
 DTSTAMP:20280621T060000Z
 DTSTART:20280621T060000Z
@@ -2253,6 +2283,16 @@ DURATION:PT30M
 SUMMARY:【ユーロ圏】ECB 政策金利発表
 DESCRIPTION:14:15は例年の時刻（公式日程に時刻の記載なし
  ）\nhttps://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1cc5945a6cafbed4158f0fa200843ee6f9b71fa@economic-calendar
+DTSTAMP:20280803T110000Z
+DTSTART:20280803T110000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2296,6 +2336,16 @@ DESCRIPTION:https://www.snb.ch/en/services-events/digital-services/event-s
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3035e8e43057a8f26bf68dc270e7de7e7055fe67@economic-calendar
+DTSTAMP:20280921T110000Z
+DTSTART:20280921T110000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1ba74ff7e9416122979f8ac775a5380cd690247d@economic-calendar
 DTSTAMP:20281012T121500Z
 DTSTART:20281012T121500Z
@@ -2313,6 +2363,16 @@ DURATION:PT30M
 SUMMARY:【英国】消費者物価指数（CPI）
 DESCRIPTION:Consumer price inflation\, UK: September 2028\nhttps://www.ons
  .gov.uk/releasecalendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97bbcc0e67b623d899ef4a2a3b1fd2b6dad42f20@economic-calendar
+DTSTAMP:20281102T120000Z
+DTSTART:20281102T120000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2343,6 +2403,16 @@ DURATION:PT30M
 SUMMARY:【スイス】SNB 政策金利発表
 DESCRIPTION:https://www.snb.ch/en/services-events/digital-services/event-s
  chedule
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eed2936b7069394641df227e21505ecdeeace2cc@economic-calendar
+DTSTAMP:20281214T120000Z
+DTSTART:20281214T120000Z
+DURATION:PT30M
+SUMMARY:【英国】BoE 政策金利発表
+DESCRIPTION:12:00は例年の時刻（公式日程に時刻の記載なし
+ ）\nhttps://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

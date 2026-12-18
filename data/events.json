@@ -1,5 +1,7 @@
 {
- "failedSources": [],
+ "failedSources": [
+  "statcan"
+ ],
  "events": [
   {
    "region": "ユーロ圏",
@@ -1631,15 +1633,6 @@
    "source": "fomc"
   },
   {
-   "region": "ユーロ圏",
-   "label": "ECB 政策金利発表",
-   "start": "2027-10-28T12:15:00Z",
-   "allDay": false,
-   "sourceUrl": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-   "note": "14:15は例年の時刻（公式日程に時刻の記載なし）",
-   "source": "ecb"
-  },
-  {
    "region": "米国",
    "label": "GDP",
    "start": "2027-10-28T12:30:00Z",
@@ -1910,6 +1903,15 @@
    "source": "ons"
   },
   {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-02-03T12:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
+  },
+  {
    "region": "ユーロ圏",
    "label": "ECB 政策金利発表",
    "start": "2028-02-03T13:15:00Z",
@@ -1935,6 +1937,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "GDP monthly estimate, UK: December 2027",
    "source": "ons"
+  },
+  {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-03-09T12:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
   },
   {
    "region": "英国",
@@ -1971,6 +1982,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "Consumer price inflation, UK: March 2028",
    "source": "ons"
+  },
+  {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-04-27T11:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
   },
   {
    "region": "ユーロ圏",
@@ -2010,6 +2030,15 @@
   },
   {
    "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-06-15T11:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
+  },
+  {
+   "region": "英国",
    "label": "消費者物価指数（CPI）",
    "start": "2028-06-21T06:00:00Z",
    "allDay": false,
@@ -2034,6 +2063,15 @@
    "sourceUrl": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
    "note": "14:15は例年の時刻（公式日程に時刻の記載なし）",
    "source": "ecb"
+  },
+  {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-08-03T11:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
   },
   {
    "region": "英国",
@@ -2072,6 +2110,15 @@
    "source": "snb"
   },
   {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-09-21T11:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
+  },
+  {
    "region": "ユーロ圏",
    "label": "ECB 政策金利発表",
    "start": "2028-10-12T12:15:00Z",
@@ -2088,6 +2135,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "Consumer price inflation, UK: September 2028",
    "source": "ons"
+  },
+  {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-11-02T12:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
   },
   {
    "region": "英国",
@@ -2115,6 +2171,15 @@
    "sourceUrl": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
    "note": "",
    "source": "snb"
+  },
+  {
+   "region": "英国",
+   "label": "BoE 政策金利発表",
+   "start": "2028-12-14T12:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "note": "12:00は例年の時刻（公式日程に時刻の記載なし）",
+   "source": "boe"
   },
   {
    "region": "英国",
