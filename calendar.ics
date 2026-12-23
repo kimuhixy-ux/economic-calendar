@@ -565,8 +565,8 @@ DTSTAMP:20270120T070000Z
 DTSTART:20270120T070000Z
 DURATION:PT30M
 SUMMARY:【英国】消費者物価指数（CPI）
-DESCRIPTION:Consumer price inflation\, UK: December 2026\nhttps://www.ons.
- gov.uk/releasecalendar
+DESCRIPTION:Consumer price inflation\, UK: December 2026 time series\nhttp
+ s://www.ons.gov.uk/releasecalendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
