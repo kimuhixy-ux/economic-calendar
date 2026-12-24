@@ -1,6 +1,6 @@
 {
  "failedSources": [
-  "statcan"
+  "abs"
  ],
  "events": [
   {
@@ -479,6 +479,15 @@
    "sourceUrl": "https://ec.europa.eu/eurostat/news/release-calendar",
    "note": "Flash estimate inflation euro area / December 2026",
    "source": "eurostat"
+  },
+  {
+   "region": "カナダ",
+   "label": "雇用統計",
+   "start": "2027-01-08T13:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
+   "note": "Labour Force Survey, December 2026",
+   "source": "statcan"
   },
   {
    "region": "英国",
