@@ -454,15 +454,6 @@
    "source": "bea"
   },
   {
-   "region": "中国",
-   "label": "製造業PMI",
-   "start": "2026-12-31T01:30:00Z",
-   "allDay": false,
-   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
-   "note": "",
-   "source": "nbs"
-  },
-  {
    "region": "豪州",
    "label": "消費者物価指数（CPI）",
    "start": "2027-01-06T00:30:00Z",
@@ -490,6 +481,15 @@
    "source": "statcan"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-01-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "月次GDP",
    "start": "2027-01-15T07:00:00Z",
@@ -506,6 +506,15 @@
    "sourceUrl": "https://www.census.gov/economic-indicators/calendar-listview.html",
    "note": "",
    "source": "census"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-01-18T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -607,6 +616,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-01-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-02-02T10:00:00Z",
@@ -677,6 +695,15 @@
    "sourceUrl": "https://ec.europa.eu/eurostat/news/release-calendar",
    "note": "Flash estimate GDP and employment - EU and euro area / Q4/2026",
    "source": "eurostat"
+  },
+  {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-02-16T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -751,6 +778,15 @@
    "source": "bea"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-03-01T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-03-02T10:00:00Z",
@@ -787,6 +823,15 @@
    "source": "japan-gdp"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-03-10T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "月次GDP",
    "start": "2027-03-11T07:00:00Z",
@@ -794,6 +839,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "GDP monthly estimate, UK: January 2027",
    "source": "ons"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-03-16T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -904,6 +958,15 @@
    "source": "abs"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-03-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "米国",
    "label": "GDP",
    "start": "2027-03-31T12:30:00Z",
@@ -931,6 +994,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-04-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "月次GDP",
    "start": "2027-04-14T06:00:00Z",
@@ -938,6 +1010,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "GDP monthly estimate, UK: February 2027",
    "source": "ons"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-04-16T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "米国",
@@ -1039,6 +1120,15 @@
    "source": "bea"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-04-30T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "GDP速報",
    "start": "2027-04-30T09:00:00Z",
@@ -1064,6 +1154,15 @@
    "sourceUrl": "https://www.rba.gov.au/schedules-events/calendar/",
    "note": "",
    "source": "rba"
+  },
+  {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-05-12T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -1100,6 +1199,15 @@
    "sourceUrl": "https://www.census.gov/economic-indicators/calendar-listview.html",
    "note": "",
    "source": "census"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-05-18T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "豪州",
@@ -1156,6 +1264,15 @@
    "source": "bea"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-05-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-06-01T09:00:00Z",
@@ -1183,6 +1300,15 @@
    "source": "japan-gdp"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-06-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "米国",
    "label": "FOMC 政策金利発表",
    "start": "2027-06-09T18:00:00Z",
@@ -1208,6 +1334,15 @@
    "sourceUrl": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
    "note": "公表時刻は会合ごとに異なるため終日予定",
    "source": "boj"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-06-15T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -1282,6 +1417,15 @@
    "source": "bea"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-06-30T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-07-01T09:00:00Z",
@@ -1291,6 +1435,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-07-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "月次GDP",
    "start": "2027-07-14T06:00:00Z",
@@ -1298,6 +1451,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "GDP monthly estimate, UK: May 2027",
    "source": "ons"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-07-15T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "米国",
@@ -1390,6 +1552,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-07-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-08-03T09:00:00Z",
@@ -1397,6 +1568,15 @@
    "sourceUrl": "https://ec.europa.eu/eurostat/news/release-calendar",
    "note": "Flash estimate inflation euro area / July 2027",
    "source": "eurostat"
+  },
+  {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-08-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "豪州",
@@ -1435,6 +1615,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-08-16T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "米国",
    "label": "小売売上高",
    "start": "2027-08-16T12:30:00Z",
@@ -1471,6 +1660,15 @@
    "source": "bea"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-08-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-09-01T09:00:00Z",
@@ -1487,6 +1685,15 @@
    "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
    "note": "9:45は例年の時刻（公式日程に時刻の記載なし）",
    "source": "boc"
+  },
+  {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-09-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "ユーロ圏",
@@ -1523,6 +1730,15 @@
    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "note": "経済見通し（SEP）あり。14:00は例年の時刻（公式日程に時刻の記載なし）",
    "source": "fomc"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-09-16T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -1570,6 +1786,15 @@
    "source": "rba"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-09-30T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "米国",
    "label": "GDP",
    "start": "2027-09-30T12:30:00Z",
@@ -1597,6 +1822,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-10-14T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "月次GDP",
    "start": "2027-10-14T06:00:00Z",
@@ -1613,6 +1847,15 @@
    "sourceUrl": "https://www.census.gov/economic-indicators/calendar-listview.html",
    "note": "",
    "source": "census"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-10-20T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -1687,6 +1930,15 @@
    "source": "eurostat"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-10-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "豪州",
    "label": "RBA 政策金利発表",
    "start": "2027-11-02T03:30:00Z",
@@ -1714,6 +1966,15 @@
    "source": "boe"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-11-10T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "GDP速報",
    "start": "2027-11-12T07:00:00Z",
@@ -1730,6 +1991,15 @@
    "sourceUrl": "https://www.ons.gov.uk/releasecalendar",
    "note": "GDP monthly estimate, UK: September 2027",
    "source": "ons"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-11-15T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "ユーロ圏",
@@ -1786,6 +2056,15 @@
    "source": "bea"
   },
   {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-11-30T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "ユーロ圏",
    "label": "HICP速報（消費者物価）",
    "start": "2027-12-01T10:00:00Z",
@@ -1813,6 +2092,15 @@
    "source": "boc"
   },
   {
+   "region": "中国",
+   "label": "消費者物価指数（CPI）",
+   "start": "2027-12-09T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
+  },
+  {
    "region": "英国",
    "label": "月次GDP",
    "start": "2027-12-10T07:00:00Z",
@@ -1829,6 +2117,15 @@
    "sourceUrl": "https://www.rba.gov.au/schedules-events/calendar/",
    "note": "",
    "source": "rba"
+  },
+  {
+   "region": "中国",
+   "label": "主要経済指標（GDP・工業生産・小売）",
+   "start": "2027-12-15T02:00:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
@@ -1901,6 +2198,15 @@
    "sourceUrl": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
    "note": "Personal Income and Outlays, November 2027",
    "source": "bea"
+  },
+  {
+   "region": "中国",
+   "label": "製造業PMI",
+   "start": "2027-12-31T01:30:00Z",
+   "allDay": false,
+   "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202612/t20261229_1966201.html",
+   "note": "",
+   "source": "nbs"
   },
   {
    "region": "英国",
